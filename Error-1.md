@@ -1,4 +1,4 @@
-This error occurs should the tesseract engine fail to initialize. 
+This error occurs should the tesseract engine fail during initialisation. 
 
 ### Common reasons are:
 
