@@ -10,4 +10,4 @@ The .net wrapper (this library) needs to load the native tesseract and leptonica
 
 While you will generally only get a generic ``System.DllNotFoundException`` exception due to the fallback on dotnet's loading routines. We do write a lot of output about the detected architectures and searched paths to the standard trace which will be helpful for figuring out what is going on.
 
-If you cannot resolve the issue please file an issue including the operating system your executing the code on, the target architecture for the entry program, and a copy of the full standard output and trace outputs. Note you'll need to enable System.Diagnostics.Trace output since it's disabled by default.
+If you cannot resolve the issue please file an issue including the operating system your executing the code on, the target architecture for the entry program, and a copy of the full standard and trace outputs. Note you'll need to enable System.Diagnostics.Trace output since it's disabled by default.
