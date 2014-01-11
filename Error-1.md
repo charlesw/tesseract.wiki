@@ -1,4 +1,4 @@
-This error occurs should the tesseract engine fail during initialisation. 
+This error occurs should the tesseract engine fail during initialization. 
 
 ### Common reasons are:
 
@@ -9,3 +9,5 @@ This error occurs should the tesseract engine fail during initialisation.
 ### Further diagnosis
 
 While Tesseract only returns a success / fail response, it does however write out a lot more information about why the operation failed to standard output which can be used to diagnose the error.
+
+If you still cannot resolve the issue please file an issue including what the parameter values are being passed in and the entire standard output.
