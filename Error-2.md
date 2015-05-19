@@ -1,6 +1,6 @@
 The .net wrapper (this library) needs to load the native tesseract and leptonica libraries. The loading routine will try to identify the correct version of the dll that should reside in the x86 or x64 folder under you bin folder based on the executing CPU architecture.
 
-## Common reasons for failure are:
+### Common reasons for failure are:
 
 1. The Visual Studio 2012 x86 & x64 Runtime is not installed, as detailed on the main readme page these can be found [here](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
 2. The x86 and x64 versions leptonica (liblept168.dll) and tesseract (libtesseract302.dll) were not copied to their respective folders in the bin directory. 
