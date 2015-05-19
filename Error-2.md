@@ -1,4 +1,4 @@
-This error occurs when Tesseract wrapper fails to load the native tesseract and leptonica libraries. The loading routine will try to identify the correct version of the dll that should reside in the x86 or x64 folder under you bin folder based on the executing CPU architecture.
+This error occurs when the Tesseract wrapper fails to load the native tesseract and leptonica libraries. The loading routine will try to identify the correct version of the dll that should reside in the x86 or x64 folder under you bin folder based on the executing CPU architecture.
 
 ### Common reasons for failure are:
 
