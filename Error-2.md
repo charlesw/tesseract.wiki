@@ -2,8 +2,8 @@ This error occurs when the Tesseract wrapper fails to load the native tesseract 
 
 ### Common reasons for failure are:
 
-1. The Visual Studio 2012 x86 & x64 Runtime is not installed, as detailed on the main readme page these can be found [here](http://www.microsoft.com/en-us/download/details.aspx?id=30679).
-2. The x86 and x64 versions leptonica (liblept168.dll) and tesseract (libtesseract302.dll) were not copied to their respective folders in the bin directory. 
+1. The Visual Studio 2015 x86 & x64 Runtime is not installed, as detailed on the main readme page these can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+2. The x86 and x64 versions leptonica (liblept172.dll) and tesseract (libtesseract304.dll) were not copied to their respective folders in the bin directory. 
 3. DotNet may be reporting the wrong architecture, for instance a known issue is that for an Application compiled using the prefer 32-bit flag will report it's running on x64 when running on windows 64-bit OS (see issue #55). A common workaround is to either change the cpu architecture to x86.
 4. Your running this on an unsupported architecture (e.g. ARM).
 
