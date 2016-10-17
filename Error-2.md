@@ -11,6 +11,11 @@ This error occurs when the Tesseract wrapper fails to load the native tesseract 
 
 Tesseract will write the detected architectures and paths searched to the System.Diagnostics source named "Tesseract" which will be helpful for figuring out what is going on. An example configuration is provided at the end of the page.
 
+If the correct version of the library is being found but fails to load, the log will tell you if this is the case, then the next step is to enable logging of binding errors and check the fusion log. Note that it's been my experience that Windows may log these errors to the Windows Event Log so it might be worth checking that first. Further details can be found here:
+
+* https://blogs.msdn.microsoft.com/suzcook/2003/05/29/debugging-assembly-loading-failures/
+* http://stackoverflow.com/questions/255669/how-to-enable-assembly-bind-failure-logging-fusion-in-net 
+
 If you cannot resolve the issue please file a new issue including the library version, operating system your executing the code on, the target architecture for the entry program, and a copy of the full standard and trace outputs. Note you'll need to enable System.Diagnostics output for the Tesseract source as previously mentioned.
 
 ### Example System.Diagnostics configuration
