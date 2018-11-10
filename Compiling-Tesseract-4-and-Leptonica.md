@@ -1,5 +1,3 @@
-# Building libtesseract and leptonica
-
 Sometimes custom versions of tesseract library might be needed.
 To produce the valid `libtesseract` and `leptonica` dll's, each library must be built with statically linked dependencies and then placed in x64/x86 directory from where the C# wrapper will load it.
 
