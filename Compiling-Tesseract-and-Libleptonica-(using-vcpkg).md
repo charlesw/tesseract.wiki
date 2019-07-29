@@ -1,5 +1,7 @@
 The following differ from [[Compiling-Tesseract-and-Leptonica]] in that they use vcpkg to manage the dependencies. The main benefit of this is that it's possible to compile tesseract against the leptonica dll rather than statically linking leptonica into tesseract which increases file size (since the leptonica dll is still required). 
 
+Note: While I have tried this against Tesseract 4's official released source I haven't yet tried it against the recently released 4.1 source so your mileage may very.
+
 1. Install Visual Studio 2017 & CMake
 2. Install [vcpkg](https://github.com/Microsoft/vcpkg/) 
 	* Note: I also set an environment variable VCPKG_HOME to this directory and added it to path for convenience
