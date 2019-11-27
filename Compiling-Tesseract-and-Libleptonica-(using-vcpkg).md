@@ -20,7 +20,7 @@ The following differ from [[Compiling-Tesseract-and-Leptonica]] in that they use
 	cmake .. -G "Visual Studio 16 2019" -A x64 -DCMAKE_TOOLCHAIN_FILE=%VCPKG_HOME%\scripts\buildsystems\vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static -DCMAKE_INSTALL_PREFIX=..\..\build\x64
 	cmake --build . --config Release --target install
 	```
-4. Build Tesseract:
+5. Build Tesseract:
 	
 	Notes: 	
 	* Building training tools also requires ICU, as this isn't directory required for .net wrapper around tesseract this has been disabled.
@@ -38,7 +38,11 @@ The following differ from [[Compiling-Tesseract-and-Leptonica]] in that they use
 	cmake .. -G "Visual Studio 16 2019" -A x64  -DBUILD_TRAINING_TOOLS=OFF -DCMAKE_INSTALL_PREFIX=..\..\build\x64
 	cmake --build . --config Release --target install
 	```
+### Building leptonica (master)
 
+In order to build the current master branch of leptonica, as of 2019-11-27, "SW_BUILD" must be disabled as it's not available on windows. This can be accomplished by adding ``-DSW_BUILD=OFF`` to the cmake command line above.
+
+See: [Issue 497](https://github.com/charlesw/tesseract/issues/497#issuecomment-559010640)
 	
 ### Disabling AVX optimisations
 
