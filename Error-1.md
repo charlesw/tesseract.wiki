@@ -5,12 +5,12 @@ This error occurs should the tesseract engine fail during initialization.
 * The language data was build for a different version of tesseract. For example you should not use the language data built for 3.04 with Tesseract 3.02.
 * The language data doesn't reside in a folder that named ``tessdata`` (see [Issue #148](https://github.com/charlesw/tesseract/issues/148)).
 * The language data path does not exist or doesn't hold language data files for the requested language.
-* The language data path ends in a ``/`` or ``\`` character.
 * The language data does exist but was built for a different version of tesseract or is otherwise corrupt.
 
 ### Common reasons for previous releases
 
 * Tesseract 3.02 will ignore the specified language data path if the ``TESSDATA_PREFIX`` environment variable is defined, and use this value instead (See [Issue 103](https://github.com/charlesw/tesseract/issues/103)). 
+* The language data path ends in a ``/`` or ``\`` character (The wrapper will do some prepossessing to rectify this now).
 
 ### Further diagnosis
 
